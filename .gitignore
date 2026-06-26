@@ -1,0 +1,17 @@
+# Visual Studio temporary files
+/.vs
+
+# User-specific files
+/src/bin
+/src/obj
+
+# User-specific Visual Studio settings
+/src/InnoSetupDesktopApp.csproj.user
+
+# Publish output files
+publish/*
+!publish/.gitkeep
+
+# Inno Setup installer output files
+installer/output/*
+!installer/output/.gitkeep
