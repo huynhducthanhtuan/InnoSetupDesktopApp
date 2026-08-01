@@ -27,7 +27,3 @@ This project was created for learning purposes to understand the installer creat
 
 - .NET (WPF)
 - [Inno Setup](https://jrsoftware.org/isdl.php)
-
-## Disclaimer
-
-This is a personal study project intended to explore how Inno Setup works with .NET desktop applications. It is **not** intended for production use.
